@@ -1,0 +1,15 @@
+ <!-- Logo -->
+                                    <div class="relative -mt-8 sm:-mt-10 flex-shrink-0">
+                                        @if($vendor->shop_logo_url)
+                                            <img src="{{ asset('storage/' . $vendor->shop_logo_url) }}" 
+                                                 alt="{{ $vendor->vendor_name }} logo" 
+                                                 class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl object-cover border-3 border-white shadow-lg"
+                                                 loading="lazy">
+                                        @else
+                                            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gray-100
+                                                       flex items-center justify-center font-bold text-gray-500 text-base sm:text-lg 
+                                                       border-3 border-white shadow-lg">
+                                                {{ strtoupper(substr($vendor->vendor_name, 0, 1)) }}
+                                            </div>
+                                        @endif
+                                    </div>

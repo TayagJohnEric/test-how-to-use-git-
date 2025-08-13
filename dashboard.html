@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Success Alert</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+</head>
+<body class="bg-white p-6">
+  <div class="max-w-md mx-auto rounded-md border border-green-200 bg-green-50 p-4 flex items-center justify-between shadow-sm">
+    <!-- Alert Message -->
+    <div class="flex items-center space-x-2 text-green-700 text-sm font-semibold leading-tight">
+      <i class="fas fa-check"></i>
+      <span>Budget updated successfully</span>
+    </div>
+    
+    <!-- Close Button -->
+    <button aria-label="Close" class="text-green-400 hover:text-green-600 focus:outline-none">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+</body>
+</html>
